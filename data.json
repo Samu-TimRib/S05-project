@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "disciplina": "C213 - Sistemas Digitais",
+    "professor": "Chris K.",
+    "horarios": [
+      { "dia": "SEG", "inicio": "19:30", "fim": "21:10", "local": "Sala 10" },
+      { "dia": "QUA", "inicio": "13:30", "fim": "15:10", "local": "Lab Hrd" },
+      { "dia": "SEX", "inicio": "17:30", "fim": "19:10", "local": "Sala 15" }
+    ],
+    "notas": {
+      "p1": 85,
+      "p2": 70,
+      "trabalhos": 90
+    },
+    "frequencia": "2/20",
+    "prova_alert": true,
+    "prova_data": "12/05"
+  },
+  {
+    "id": 2,
+    "disciplina": "C111 - Análise de Dados",
+    "professor": "Renzo",
+    "horarios": [
+      { "dia": "TER", "inicio": "19:30", "fim": "21:10", "local": "Lab 3" },
+      { "dia": "QUI", "inicio": "10:00", "fim": "11:40", "local": "Lab 3" }
+    ],
+    "notas": {
+      "p1": 45,
+      "p2": 50,
+      "trabalhos": 60
+    },
+    "frequencia": "4/20",
+    "prova_alert": false,
+    "prova_data": ""
+  },
+  {
+    "id": 3,
+    "disciplina": "M005 - Cálculo Numérico",
+    "professor": "Guilherme",
+    "horarios": [
+      { "dia": "SEG", "inicio": "08:00", "fim": "09:40", "local": "Sala 12" },
+      { "dia": "SEX", "inicio": "08:00", "fim": "09:40", "local": "Sala 12" }
+    ],
+    "notas": {
+      "p1": 60,
+      "p2": 65,
+      "trabalhos": 80
+    },
+    "frequencia": "0/20",
+    "prova_alert": true,
+    "prova_data": "15/05"
+  }
+]
